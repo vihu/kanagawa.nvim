@@ -125,6 +125,49 @@ local palette = {
     lotusTeal2 = "#6693bf",
     lotusTeal3 = "#5a7785",
     lotusCyan = "#d7e3d8",
+
+    -- Washi: Solarized-light paper + Flexoki-light ink (light theme)
+    washiInk0 = "#1c1b1a", -- darkest ink (terminal black)
+    washiInk1 = "#282726", -- fg
+    washiInk2 = "#575653", -- fg_dim, operator
+
+    washiWhite0 = "#e4e0d1", -- bg_m3, floats
+    washiWhite1 = "#ede8d9", -- bg_m2, bg_dim
+    washiWhite2 = "#f7f3e4", -- bg_m1
+    washiWhite3 = "#fef9ea", -- bg (paper)
+    washiWhite4 = "#f0ebdc", -- bg_p1, gutter
+    washiWhite5 = "#e9e4d5", -- bg_p2
+
+    washiGray = "#878580", -- comment, bright black
+    washiGray2 = "#696762", -- punctuation, float border
+    washiGray3 = "#a5a299", -- nontext, whitespace, deprecated
+
+    washiRed = "#af3029", -- Flexoki red 600
+    washiOrange = "#bc5215", -- Flexoki orange 600
+    washiYellow = "#ad8301", -- Flexoki yellow 600
+    washiGreen = "#66800b", -- Flexoki green 600
+    washiCyan = "#24837b", -- Flexoki cyan 600
+    washiBlue = "#205ea6", -- Flexoki blue 600
+    washiViolet = "#5e409d", -- Flexoki purple 600 (keyword)
+    washiMagenta = "#a02f6f", -- Flexoki magenta 600 (number)
+    washiViolet2 = "#776eb6", -- Solarized violet x Flexoki purple (parameter)
+
+    washiRed2 = "#d14d41", -- Flexoki red 400 (bright)
+    washiOrange2 = "#da702c", -- Flexoki orange 400
+    washiYellow2 = "#d0a215", -- Flexoki yellow 400
+    washiGreen2 = "#879a39", -- Flexoki green 400
+    washiCyan2 = "#3aa99f", -- Flexoki cyan 400
+    washiBlue2 = "#4385be", -- Flexoki blue 400
+    washiMagenta2 = "#ce5d97", -- Flexoki magenta 400
+
+    washiVisual = "#e2eae8", -- visual selection bg
+    washiSearch = "#e6d5af", -- search bg
+    washiSel = "#dae6e8", -- pmenu selection bg
+
+    washiDiffAdd = "#e4e5c9",
+    washiDiffDelete = "#f5daca",
+    washiDiffChange = "#e3e6e3",
+    washiDiffText = "#ccd7dd",
 }
 
 local M = {}

@@ -398,4 +398,106 @@ return {
             },
         }
     end,
+    ---@param palette PaletteColors
+    ---@return ThemeColors
+    washi = function(palette)
+        return {
+            ui = {
+                fg         = palette.washiInk1,
+                fg_dim     = palette.washiInk2,
+                fg_reverse = palette.washiWhite2,
+
+                bg_dim     = palette.washiWhite1,
+                bg_gutter  = palette.washiWhite4,
+
+                bg_m3      = palette.washiWhite0,
+                bg_m2      = palette.washiWhite1,
+                bg_m1      = palette.washiWhite2,
+                bg         = palette.washiWhite3,
+                bg_p1      = palette.washiWhite4,
+                bg_p2      = palette.washiWhite5,
+
+                nontext    = palette.washiGray3,
+                whitespace = palette.washiGray3,
+                special    = palette.washiViolet,
+
+                bg_visual  = palette.washiVisual,
+                bg_search  = palette.washiSearch,
+
+                pmenu      = {
+                    fg       = palette.washiInk2,
+                    fg_sel   = "none", -- This is important to make highlights pass-through
+                    bg       = palette.washiWhite1,
+                    bg_sel   = palette.washiSel,
+                    bg_sbar  = palette.washiWhite0,
+                    bg_thumb = palette.washiGray3,
+                },
+                float      = {
+                    fg        = palette.washiInk2,
+                    bg        = palette.washiWhite0,
+                    fg_border = palette.washiGray2,
+                    bg_border = palette.washiWhite0,
+                },
+            },
+            syn = {
+                string     = palette.washiGreen,
+                variable   = "none",
+                number     = palette.washiMagenta,
+                constant   = palette.washiOrange,
+                identifier = palette.washiYellow,
+                parameter  = palette.washiViolet2,
+                fun        = palette.washiBlue,
+                statement  = palette.washiViolet,
+                keyword    = palette.washiViolet,
+                operator   = palette.washiInk2,
+                preproc    = palette.washiRed,
+                type       = palette.washiCyan,
+                regex      = palette.washiOrange,
+                deprecated = palette.washiGray3,
+                comment    = palette.washiGray,
+                punct      = palette.washiGray2,
+                special1   = palette.washiCyan,
+                special2   = palette.washiRed,
+                special3   = palette.washiRed,
+            },
+            vcs = {
+                added   = palette.washiGreen,
+                removed = palette.washiRed,
+                changed = palette.washiYellow,
+            },
+            diff = {
+                add    = palette.washiDiffAdd,
+                delete = palette.washiDiffDelete,
+                change = palette.washiDiffChange,
+                text   = palette.washiDiffText,
+            },
+            diag = {
+                error   = palette.washiRed,
+                ok      = palette.washiGreen,
+                warning = palette.washiOrange,
+                info    = palette.washiBlue,
+                hint    = palette.washiCyan,
+            },
+            term = {
+                palette.washiInk0, -- black
+                palette.washiRed, -- red
+                palette.washiGreen, -- green
+                palette.washiYellow, -- yellow
+                palette.washiBlue, -- blue
+                palette.washiMagenta, -- magenta
+                palette.washiCyan, -- cyan
+                palette.washiInk1, -- white
+                palette.washiGray, -- bright black
+                palette.washiRed2, -- bright red
+                palette.washiGreen2, -- bright green
+                palette.washiYellow2, -- bright yellow
+                palette.washiBlue2, -- bright blue
+                palette.washiMagenta2, -- bright magenta
+                palette.washiCyan2, -- bright cyan
+                palette.washiInk2, -- bright white
+                palette.washiOrange, -- extended color 1
+                palette.washiRed2, -- extended color 2
+            },
+        }
+    end,
 }

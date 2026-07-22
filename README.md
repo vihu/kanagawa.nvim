@@ -64,7 +64,7 @@ require('kanagawa').setup({
     terminalColors = true,       -- define vim.g.terminal_color_{0,17}
     colors = {                   -- add/modify theme and palette colors
         palette = {},
-        theme = { wave = {}, lotus = {}, dragon = {}, all = {} },
+        theme = { wave = {}, lotus = {}, dragon = {}, washi = {}, all = {} },
     },
     overrides = function(colors) -- add/modify highlights
         return {}
@@ -93,11 +93,12 @@ vim.cmd("colorscheme kanagawa")
 
 ## Themes
 
-Kanagawa comes in three variants:
+Kanagawa comes in four variants:
 
 - `wave` the default heart-warming theme,
 - `dragon` for those late-night sessions
-- `lotus` for when you're out in the open.
+- `lotus` for when you're out in the open,
+- `washi` (和紙) ink on warm paper — a light theme pairing Solarized-light's background with Flexoki-light's contrast.
 
 Themes can be changed in three ways:
 
@@ -110,6 +111,7 @@ Themes can be changed in three ways:
   vim.cmd("colorscheme kanagawa-wave")
   vim.cmd("colorscheme kanagawa-dragon")
   vim.cmd("colorscheme kanagawa-lotus")
+  vim.cmd("colorscheme kanagawa-washi")
   ```
 
   or
