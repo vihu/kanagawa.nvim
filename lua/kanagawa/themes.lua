@@ -444,7 +444,7 @@ return {
                 variable   = "none",
                 number     = palette.washiMagenta,
                 constant   = palette.washiOrange,
-                identifier = palette.washiYellow,
+                identifier = palette.washiYellow3,
                 parameter  = palette.washiViolet2,
                 fun        = palette.washiBlue,
                 statement  = palette.washiViolet,

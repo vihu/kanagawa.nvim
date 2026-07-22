@@ -138,13 +138,14 @@ local palette = {
     washiWhite4 = "#f0ebdc", -- bg_p1, gutter
     washiWhite5 = "#e9e4d5", -- bg_p2
 
-    washiGray = "#878580", -- comment, bright black
+    washiGray = "#7a786e", -- comment, bright black
     washiGray2 = "#696762", -- punctuation, float border
-    washiGray3 = "#a5a299", -- nontext, whitespace, deprecated
+    washiGray3 = "#868479", -- nontext, whitespace, deprecated
 
     washiRed = "#af3029", -- Flexoki red 600
     washiOrange = "#bc5215", -- Flexoki orange 600
     washiYellow = "#ad8301", -- Flexoki yellow 600
+    washiYellow3 = "#94700c", -- darker olive (identifiers/atoms)
     washiGreen = "#66800b", -- Flexoki green 600
     washiCyan = "#24837b", -- Flexoki cyan 600
     washiBlue = "#205ea6", -- Flexoki blue 600
